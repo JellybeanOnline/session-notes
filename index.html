@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Strategic Thought Partner — Session Guide &amp; Notes</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #0F1923;
+    color: #E8F0EE;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    padding: 48px 24px;
+  }
+
+  .page { max-width: 760px; margin: 0 auto; }
+
+  header {
+    border-top: 4px solid #00C9B1;
+    padding-top: 32px;
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #00C9B1;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  header p {
+    font-size: 14px;
+    color: #7A9EA8;
+    line-height: 1.6;
+    max-width: 580px;
+  }
+
+  .session-meta {
+    background: #1A2E3B;
+    border: 1px solid #223344;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 40px;
+  }
+
+  .section {
+    margin-bottom: 40px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .section-num {
+    width: 32px;
+    height: 32px;
+    background: #00C9B1;
+    color: #0F1923;
+    font-weight: 700;
+    font-size: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #fff;
+  }
+
+  .fields {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .field-row-3 {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+  }
+
+  @media (max-width: 560px) {
+    .field-row { grid-template-columns: 1fr; }
+    .field-row-3 { grid-template-columns: 1fr; }
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #00C9B1;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .sublabel {
+    font-size: 11px;
+    color: #7A9EA8;
+    margin-top: -4px;
+    margin-bottom: 2px;
+    font-style: italic;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="date"],
+  select,
+  textarea {
+    background: #1A2E3B;
+    border: 1px solid #223344;
+    border-radius: 8px;
+    color: #E8F0EE;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    padding: 12px 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #00C9B1;
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 90px;
+    line-height: 1.5;
+  }
+
+  select option { background: #1A2E3B; }
+
+  .scale-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .scale-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #7A9EA8;
+    margin-top: 4px;
+  }
+
+  .scale-btn {
+    flex: 1;
+    background: #1A2E3B;
+    border: 1px solid #223344;
+    border-radius: 6px;
+    color: #7A9EA8;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 4px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.15s;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .scale-btn:hover, .scale-btn.active {
+    background: #00C9B1;
+    border-color: #00C9B1;
+    color: #0F1923;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid #1A2E3B;
+    margin: 40px 0;
+  }
+
+  .action-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .action-item-header {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #7A9EA8;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0 2px;
+  }
+
+  .btn-remove {
+    background: transparent;
+    border: 1px solid #223344;
+    border-radius: 8px;
+    color: #7A9EA8;
+    font-size: 13px;
+    padding: 12px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  .btn-remove:hover { border-color: #C9555A; color: #C9555A; }
+
+  .btn-add {
+    align-self: flex-start;
+    background: transparent;
+    border: 1px dashed #00C9B1;
+    border-radius: 8px;
+    color: #00C9B1;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s;
+  }
+
+  .btn-add:hover { background: rgba(0,201,177,0.08); }
+
+  .submit-row {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-ghost {
+    background: transparent;
+    border: 1px solid #223344;
+    border-radius: 8px;
+    color: #7A9EA8;
+    font-size: 13px;
+    padding: 12px 24px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  .btn-ghost:hover { border-color: #7A9EA8; color: #E8F0EE; }
+
+  .btn-primary {
+    background: #00C9B1;
+    border: none;
+    border-radius: 8px;
+    color: #0F1923;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 13px 32px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s;
+  }
+
+  .btn-primary:hover { background: #00b09d; }
+
+  @media print {
+    body { background: #fff; color: #000; padding: 0; }
+    .page { max-width: 100%; }
+    .submit-row { display: none; }
+    input, select, textarea { background: #fff; color: #000; border: 1px solid #999; }
+    .section-num { background: #000; color: #fff; }
+    .btn-remove, .btn-add { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="eyebrow">Session Guide</div>
+    <h1>Conversation &amp; Notes</h1>
+    <p>Use this as a live guide during the session — prompts to steer the conversation, plus space to capture notes, decisions, and next steps as you go.</p>
+  </header>
+
+  <form id="sessionForm" action="https://formsubmit.co/myfriend.gravity@gmail.com" method="POST">
+
+    <!-- FormSubmit config (not shown to user) -->
+    <input type="hidden" name="_subject" value="Session Notes"/>
+    <input type="hidden" name="_template" value="table"/>
+    <input type="hidden" name="_captcha" value="false"/>
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"/>
+
+    <!-- Session meta -->
+    <div class="session-meta">
+      <div class="fields">
+        <div class="field-row">
+          <div class="field">
+            <label>Client Name</label>
+            <input type="text" name="client_name" placeholder="Jane Smith"/>
+          </div>
+          <div class="field">
+            <label>Session Date</label>
+            <input type="date" name="session_date"/>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label>Session #</label>
+            <input type="text" name="session_number" placeholder="e.g. 4"/>
+          </div>
+          <div class="field">
+            <label>Format</label>
+            <select name="session_format">
+              <option value="">Select…</option>
+              <option>Video call</option>
+              <option>Phone call</option>
+              <option>In-person</option>
+              <option>Async voice notes</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Check-In -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">1</div>
+        <div class="section-title">Check-In</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label>What's changed or shifted since we last talked?</label>
+          <textarea name="checkin_changes" placeholder="Wins, setbacks, new context…"></textarea>
+        </div>
+        <div class="field">
+          <label>Progress on action items from last session</label>
+          <textarea name="checkin_progress" placeholder="What got done, what didn't, why…"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider"/>
+
+    <!-- Section 2: Today's Focus -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">2</div>
+        <div class="section-title">Today's Focus</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label>What do they want to use this session for?</label>
+          <textarea name="focus_main" placeholder="The main thing on their mind today…"></textarea>
+        </div>
+        <div class="field">
+          <label>Any new ideas or rough thoughts to get out first?</label>
+          <div class="sublabel">Don't filter — capture as-is, refine later.</div>
+          <textarea name="focus_ideas" placeholder="..." style="min-height:100px;"></textarea>
+        </div>
+        <div class="field">
+          <label>How structured should today's conversation be?</label>
+          <div class="sublabel">1 = freeform, 10 = tight agenda</div>
+          <input type="hidden" name="focus_structure" id="focus_structure" value=""/>
+          <div class="scale-row" id="structureScale">
+            <button type="button" class="scale-btn" data-val="1" onclick="setScale('structureScale',this,'focus_structure')">1</button>
+            <button type="button" class="scale-btn" data-val="2" onclick="setScale('structureScale',this,'focus_structure')">2</button>
+            <button type="button" class="scale-btn" data-val="3" onclick="setScale('structureScale',this,'focus_structure')">3</button>
+            <button type="button" class="scale-btn" data-val="4" onclick="setScale('structureScale',this,'focus_structure')">4</button>
+            <button type="button" class="scale-btn" data-val="5" onclick="setScale('structureScale',this,'focus_structure')">5</button>
+            <button type="button" class="scale-btn" data-val="6" onclick="setScale('structureScale',this,'focus_structure')">6</button>
+            <button type="button" class="scale-btn" data-val="7" onclick="setScale('structureScale',this,'focus_structure')">7</button>
+            <button type="button" class="scale-btn" data-val="8" onclick="setScale('structureScale',this,'focus_structure')">8</button>
+            <button type="button" class="scale-btn" data-val="9" onclick="setScale('structureScale',this,'focus_structure')">9</button>
+            <button type="button" class="scale-btn" data-val="10" onclick="setScale('structureScale',this,'focus_structure')">10</button>
+          </div>
+          <div class="scale-labels"><span>Freeform flow</span><span>Structured agenda</span></div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider"/>
+
+    <!-- Section 3: Conversation Notes -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">3</div>
+        <div class="section-title">Conversation Notes</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label>Key points discussed</label>
+          <textarea name="notes_keypoints" placeholder="..." style="min-height:120px;"></textarea>
+        </div>
+        <div class="field">
+          <label>Ideas / insights that came up</label>
+          <textarea name="notes_insights" placeholder="..." style="min-height:120px;"></textarea>
+        </div>
+        <div class="field">
+          <label>Challenges or blockers named</label>
+          <textarea name="notes_challenges" placeholder="..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider"/>
+
+    <!-- Section 4: Decisions & Action Items -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">4</div>
+        <div class="section-title">Decisions &amp; Action Items</div>
+      </div>
+      <div class="fields">
+        <div class="field">
+          <label>Decisions made this session</label>
+          <textarea name="decisions_made" placeholder="..."></textarea>
+        </div>
+        <div class="field">
+          <label>Action items</label>
+          <div class="action-item-header">
+            <span>Action</span><span>Owner</span><span>Due</span><span></span>
+          </div>
+          <div class="action-items" id="actionItems">
+            <div class="field-row-3">
+              <input type="text" name="action_item_1" placeholder="What needs to happen"/>
+              <input type="text" name="action_owner_1" placeholder="Who"/>
+              <input type="date" name="action_due_1"/>
+              <button type="button" class="btn-remove" onclick="this.closest('.field-row-3').remove()">✕</button>
+            </div>
+          </div>
+          <button type="button" class="btn-add" onclick="addActionItem()">+ Add action item</button>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider"/>
+
+    <!-- Section 5: Next Steps -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">5</div>
+        <div class="section-title">Next Steps</div>
+      </div>
+      <div class="fields">
+        <div class="field-row">
+          <div class="field">
+            <label>Next session date</label>
+            <input type="date" name="next_session_date"/>
+          </div>
+          <div class="field">
+            <label>Next session format</label>
+            <select name="next_session_format">
+              <option value="">Select…</option>
+              <option>Video call</option>
+              <option>Phone call</option>
+              <option>In-person</option>
+              <option>Async voice notes</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>Topics to carry forward</label>
+          <textarea name="next_topics" placeholder="What we should pick back up next time…"></textarea>
+        </div>
+        <div class="field">
+          <label>Anything to follow up on before next session</label>
+          <textarea name="next_followup" placeholder="Docs to send, things to think about, etc…"></textarea>
+        </div>
+      </div>
+    </div>
+
+    <hr class="divider"/>
+
+    <div class="submit-row">
+      <button type="button" class="btn-ghost" onclick="if(confirm('Clear all fields?')){ document.getElementById('sessionForm').reset(); clearScales(); }">Clear Form</button>
+      <button type="button" class="btn-ghost" onclick="window.print()">Print Copy</button>
+      <button type="submit" class="btn-primary">Send via Email →</button>
+    </div>
+  </form>
+
+</div>
+
+<script>
+  let actionItemCount = 1;
+
+  function setScale(groupId, btn, hiddenFieldId) {
+    document.querySelectorAll('#' + groupId + ' .scale-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (hiddenFieldId) document.getElementById(hiddenFieldId).value = btn.dataset.val;
+  }
+
+  function clearScales() {
+    document.querySelectorAll('.scale-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('focus_structure').value = '';
+  }
+
+  function addActionItem() {
+    actionItemCount++;
+    const container = document.getElementById('actionItems');
+    const row = document.createElement('div');
+    row.className = 'field-row-3';
+    row.innerHTML = `
+      <input type="text" name="action_item_${actionItemCount}" placeholder="What needs to happen"/>
+      <input type="text" name="action_owner_${actionItemCount}" placeholder="Who"/>
+      <input type="date" name="action_due_${actionItemCount}"/>
+      <button type="button" class="btn-remove" onclick="this.closest('.field-row-3').remove()">✕</button>
+    `;
+    container.appendChild(row);
+  }
+
+  // Set a meaningful email subject line right before sending
+  document.getElementById('sessionForm').addEventListener('submit', function() {
+    const name = this.querySelector('[name="client_name"]').value || 'Client';
+    const date = this.querySelector('[name="session_date"]').value || '';
+    this.querySelector('[name="_subject"]').value = 'Session Notes — ' + name + (date ? ' — ' + date : '');
+  });
+</script>
+</body>
+</html>
